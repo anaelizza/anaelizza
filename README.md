@@ -19,27 +19,23 @@ Criei este espaço para ser meu caderno técnico público e transparente: como e
 
 ### 🎯 Foco Atual
 
-| Área / Curso | Instituição | Início | Status |
+| Área / Curso | Instituição | Previsão de Término | Status |
 | :--- | :--- | :---: | :---: |
-| Cibersegurança e Pentest | Solyd | Dez/2026 | Em andamento |
-| Graduação em Geoprocessamento | — | — | Em andamento |
+| Cibersegurança e Pentest | Solyd | Dez/2028 | Em andamento |
+| Graduação em Geoprocessamento | Fatec Jacareí - Centro Paula Souza | Dez/2028 | Em andamento |
 
 ---
 
 ### 🛠️ Ferramentas e Base em Construção
 
 <p align="left">
-  <img alt="Linux" title="Linux / Kali Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+  <img alt="Kali Linux" title="Kali Linux (em estudo)" src="https://img.shields.io/badge/Kali-Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
+</p>
+
+<p align="left">
+  <img alt="Linux" title="Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
   <img alt="Git" title="Git" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img alt="GitHub" title="GitHub" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
   <img alt="Python" title="Python (em estudo)" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
   <img alt="HTML5" title="HTML5 (base anterior)" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
-  <img alt="CSS3" title="CSS3 (base anterior)" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" />
-</p>
-
----
-
-### 📂 Como este perfil será organizado
-- **`estudos-ciberseguranca`** — Anotações de aula, fundamentos de Linux, redes e resumos de laboratórios.
-- **`scripts-e-praticas`** — Pequenos scripts e testes em ambiente controlado *(em breve)*.
-- **`writeups-e-desafios`** — Registros de resolução de exercícios e desafios práticos *(em breve)*.
+  <img alt="CSS3" title="
