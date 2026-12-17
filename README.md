@@ -21,15 +21,16 @@ Criei este espaço para ser meu caderno técnico público e transparente: como e
 
 | Área / Curso | Instituição | Início | Status |
 | :--- | :--- | :---: | :---: |
-| Cibersegurança e Pentest | Solyd | Dez/2026 | Em andamento |
-| Graduação em Geoprocessamento | — | — | Em andamento |
+| Cibersegurança e Pentest | Solyd | Dez/2028 | Em andamento |
+| Graduação em Geoprocessamento | Fatec Jacareí - Centro Paula Souza | Dez/2028 | Em andamento |
 
 ---
 
 ### 🛠️ Ferramentas e Base em Construção
 
 <p align="left">
-  <img alt="Linux" title="Linux / Kali Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+  <img alt="Linux" title="Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+  <img alt="KaliLinux" title="Kali Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kali/kali-original.svg" />
   <img alt="Git" title="Git" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img alt="GitHub" title="GitHub" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
   <img alt="Python" title="Python (em estudo)" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
