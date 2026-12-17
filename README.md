@@ -29,8 +29,8 @@ Criei este espaço para ser meu caderno técnico público e transparente: como e
 ### 🛠️ Ferramentas e Base em Construção
 
 <p align="left">
-  <img alt="Linux" title="Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
-  <img alt="KaliLinux" title="Kali Linux" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kali/kali-original.svg" />
+  <img alt="Linux" title="Linux (em estudo)" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" />
+  <img alt="Kali Linux" title="Kali Linux (em estudo)" width="32px" src="https://cdn.jsdelivr.net/npm/simple-icons@v12/icons/kalilinux.svg" />
   <img alt="Git" title="Git" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
   <img alt="GitHub" title="GitHub" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
   <img alt="Python" title="Python (em estudo)" width="32px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
