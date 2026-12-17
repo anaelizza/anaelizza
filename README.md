@@ -7,10 +7,10 @@ Olá! Sou estudante de **Geoprocessamento** e estou construindo minha base em **
 Criei este espaço para ser meu caderno técnico público e transparente: como estou no início da jornada na área, uso este perfil para documentar minha evolução, anotações de estudo, comandos e laboratórios práticos conforme avanço.
 
 <p align="left">
-  <a href="SEU_LINK_DO_LINKEDIN_AQUI">
+  <a href="https://www.linkedin.com/in/ana-elizaa/">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://github.com/SEU_USUARIO_AQUI">
+  <a href="https://github.com/anaelizza">
     <img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
